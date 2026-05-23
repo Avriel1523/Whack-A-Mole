@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">Whack A Diglett</string>
+    <string name="action_settings">Settings</string>
+
+    <!-- Game screen -->
+    <string name="score_default">Score: 0</string>
+    <string name="timer_default">Time: 20s</string>
+    <string name="score_label">Score: %d</string>
+    <string name="timer_label">Time: %ds</string>
+    <string name="hole_desc">Diglett hole</string>
+    <string name="game_over">Game Over!</string>
+    <string name="final_score_label">Your score: %d</string>
+    <string name="high_score_label">Best: %d</string>
+    <string name="reset">Play Again</string>
+    <string name="menu">Menu</string>
+    <string name="paused">Paused</string>
+    <string name="resume">Resume</string>
+    <string name="back">Back</string>
+    <string name="combo_label">%dx Combo!</string>
+    <string name="countdown_go">GO!</string>
+
+    <!-- Menu screen -->
+    <string name="title_whack_a_mole">Whack A Diglett</string>
+    <string name="btn_easy">Easy</string>
+    <string name="btn_normal">Normal</string>
+    <string name="btn_hard">Hard</string>
+    <string name="btn_extreme">Extreme</string>
+    <string name="btn_extreme_locked">🔒 Extreme</string>
+    <string name="btn_normal_locked">🔒 Normal</string>
+    <string name="btn_hard_locked">🔒 Hard</string>
+    <string name="btn_normal_hint">Reach 250 pts on Easy to unlock!</string>
+    <string name="btn_hard_hint">Reach 500 pts on Normal to unlock!</string>
+    <string name="btn_extreme_hint">Reach 550 pts on Hard to unlock!</string>
+    <string name="btn_quit">Quit</string>
+    <string name="btn_play">Play</string>
+    <string name="select_difficulty">Select Difficulty</string>
+    <string name="leaderboard_title">Leaderboard</string>
+
+    <!-- Leaderboard -->
+    <string name="rank_entry">%d.  %d pts</string>
+    <string name="no_scores">No scores yet!</string>
+
+    <!-- Fragment boilerplate strings removed — fragments deleted -->
+</resources>

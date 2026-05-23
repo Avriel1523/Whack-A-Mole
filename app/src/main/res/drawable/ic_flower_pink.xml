@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Top-down pink flower -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="36dp"
+    android:height="36dp"
+    android:viewportWidth="36"
+    android:viewportHeight="36">
+
+    <!-- Petal top -->
+    <path
+        android:pathData="M18,18 Q15,10 18,4 Q21,10 18,18 Z"
+        android:fillColor="#F48FB1" />
+    <!-- Petal top-right -->
+    <path
+        android:pathData="M18,18 Q25,12 30,7 Q24,14 18,18 Z"
+        android:fillColor="#F06292" />
+    <!-- Petal right -->
+    <path
+        android:pathData="M18,18 Q26,15 32,18 Q26,21 18,18 Z"
+        android:fillColor="#F48FB1" />
+    <!-- Petal bottom-right -->
+    <path
+        android:pathData="M18,18 Q25,24 30,29 Q24,22 18,18 Z"
+        android:fillColor="#F06292" />
+    <!-- Petal bottom -->
+    <path
+        android:pathData="M18,18 Q15,26 18,32 Q21,26 18,18 Z"
+        android:fillColor="#F48FB1" />
+    <!-- Petal bottom-left -->
+    <path
+        android:pathData="M18,18 Q11,24 6,29 Q12,22 18,18 Z"
+        android:fillColor="#F06292" />
+    <!-- Petal left -->
+    <path
+        android:pathData="M18,18 Q10,15 4,18 Q10,21 18,18 Z"
+        android:fillColor="#F48FB1" />
+    <!-- Petal top-left -->
+    <path
+        android:pathData="M18,18 Q11,12 6,7 Q12,14 18,18 Z"
+        android:fillColor="#F06292" />
+
+    <!-- Centre -->
+    <path
+        android:pathData="M13,18 A5,5 0 1,1 23,18 A5,5 0 1,1 13,18 Z"
+        android:fillColor="#FFEE58" />
+    <!-- Centre highlight -->
+    <path
+        android:pathData="M15,16 A2,2 0 1,1 19,16 A2,2 0 1,1 15,16 Z"
+        android:fillColor="#FFF9C4" />
+
+</vector>

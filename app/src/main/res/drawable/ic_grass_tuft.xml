@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Top-down grass tuft: a few blades radiating from a centre point -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+
+    <!-- Blade 1 — left -->
+    <path
+        android:pathData="M24,28 Q16,20 14,10 Q18,18 24,24 Z"
+        android:fillColor="#2E7D32" />
+
+    <!-- Blade 2 — left-centre -->
+    <path
+        android:pathData="M24,28 Q19,16 20,6 Q22,16 24,24 Z"
+        android:fillColor="#388E3C" />
+
+    <!-- Blade 3 — centre (tallest) -->
+    <path
+        android:pathData="M24,28 Q24,14 24,4 Q25,14 24,24 Z"
+        android:fillColor="#43A047" />
+
+    <!-- Blade 4 — right-centre -->
+    <path
+        android:pathData="M24,28 Q29,16 28,6 Q26,16 24,24 Z"
+        android:fillColor="#388E3C" />
+
+    <!-- Blade 5 — right -->
+    <path
+        android:pathData="M24,28 Q32,20 34,10 Q30,18 24,24 Z"
+        android:fillColor="#2E7D32" />
+
+    <!-- Base dot -->
+    <path
+        android:pathData="M20,28 A4,3 0 1,1 28,28 A4,3 0 1,1 20,28 Z"
+        android:fillColor="#1B5E20" />
+
+</vector>

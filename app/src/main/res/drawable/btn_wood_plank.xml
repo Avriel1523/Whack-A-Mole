@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cartoon wooden plank button with grain lines and rounded ends -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Pressed state: darker wood -->
+    <item android:state_pressed="true">
+        <layer-list>
+            <!-- Shadow/depth layer -->
+            <item android:top="4dp" android:left="2dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/wood_dark" />
+                    <corners android:radius="12dp" />
+                </shape>
+            </item>
+            <!-- Main plank face -->
+            <item android:bottom="2dp" android:right="2dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/wood_grain" />
+                    <stroke android:width="2dp" android:color="@color/wood_dark" />
+                    <corners android:radius="12dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+
+    <!-- Normal state -->
+    <item>
+        <layer-list>
+            <!-- Shadow/depth layer -->
+            <item android:top="6dp" android:left="2dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/wood_dark" />
+                    <corners android:radius="12dp" />
+                </shape>
+            </item>
+            <!-- Main plank face -->
+            <item android:bottom="4dp" android:right="2dp">
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/wood_light" />
+                    <stroke android:width="2dp" android:color="@color/wood_dark" />
+                    <corners android:radius="12dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+
+</selector>

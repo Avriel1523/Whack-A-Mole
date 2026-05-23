@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple mole placeholder: brown circle with eyes -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Body -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#795548" />
+        </shape>
+    </item>
+
+    <!-- Left eye -->
+    <item
+        android:left="18dp"
+        android:top="22dp"
+        android:right="54dp"
+        android:bottom="54dp">
+        <shape android:shape="oval">
+            <solid android:color="#212121" />
+        </shape>
+    </item>
+
+    <!-- Right eye -->
+    <item
+        android:left="54dp"
+        android:top="22dp"
+        android:right="18dp"
+        android:bottom="54dp">
+        <shape android:shape="oval">
+            <solid android:color="#212121" />
+        </shape>
+    </item>
+
+    <!-- Nose -->
+    <item
+        android:left="34dp"
+        android:top="44dp"
+        android:right="34dp"
+        android:bottom="38dp">
+        <shape android:shape="oval">
+            <solid android:color="#E91E63" />
+        </shape>
+    </item>
+
+</layer-list>

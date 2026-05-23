@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Top-down grass: rich green with a subtle radial darkening at edges for depth -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- Base grass colour -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#388E3C" />
+        </shape>
+    </item>
+
+    <!-- Slightly lighter centre patch — gives a "lit from above" feel -->
+    <item android:left="40dp" android:top="80dp" android:right="40dp" android:bottom="80dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:type="radial"
+                android:gradientRadius="400"
+                android:startColor="#4CAF50"
+                android:endColor="#388E3C" />
+        </shape>
+    </item>
+
+</layer-list>

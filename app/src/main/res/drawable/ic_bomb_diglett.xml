@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bomb Diglett: angry red eyes, darker skin — DO NOT tap -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="96dp"
+    android:height="96dp"
+    android:viewportWidth="96"
+    android:viewportHeight="96">
+
+    <!-- Dirt hole rim -->
+    <path
+        android:pathData="M4,48 A44,44 0 1,1 92,48 A44,44 0 1,1 4,48 Z"
+        android:fillColor="#8D6E63" />
+
+    <!-- Head — darker angry tan -->
+    <path
+        android:pathData="M10,48 A38,38 0 1,1 86,48 A38,38 0 1,1 10,48 Z"
+        android:fillColor="#C4956A"
+        android:strokeColor="#8B5E3C"
+        android:strokeWidth="1.5" />
+
+    <!-- Head shading -->
+    <path
+        android:pathData="M14,60 Q48,82 82,60 Q82,86 48,90 Q14,86 14,60 Z"
+        android:fillColor="#8B5E3C"
+        android:fillAlpha="0.35" />
+
+    <!-- Angry brow left (angled down toward centre) -->
+    <path
+        android:pathData="M28,30 L44,36"
+        android:fillColor="#00000000"
+        android:strokeColor="#B71C1C"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+
+    <!-- Angry brow right -->
+    <path
+        android:pathData="M68,30 L52,36"
+        android:fillColor="#00000000"
+        android:strokeColor="#B71C1C"
+        android:strokeWidth="4"
+        android:strokeLineCap="round" />
+
+    <!-- Left eye white -->
+    <path
+        android:pathData="M28,40 A8,9 0 1,1 44,40 A8,9 0 1,1 28,40 Z"
+        android:fillColor="#FFCDD2" />
+
+    <!-- Right eye white -->
+    <path
+        android:pathData="M52,40 A8,9 0 1,1 68,40 A8,9 0 1,1 52,40 Z"
+        android:fillColor="#FFCDD2" />
+
+    <!-- Left pupil — red -->
+    <path
+        android:pathData="M33,41 A4,4.5 0 1,1 41,41 A4,4.5 0 1,1 33,41 Z"
+        android:fillColor="#D32F2F" />
+
+    <!-- Right pupil — red -->
+    <path
+        android:pathData="M57,41 A4,4.5 0 1,1 65,41 A4,4.5 0 1,1 57,41 Z"
+        android:fillColor="#D32F2F" />
+
+    <!-- Left eye shine -->
+    <path
+        android:pathData="M35,38 A2,2 0 1,1 39,38 A2,2 0 1,1 35,38 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Right eye shine -->
+    <path
+        android:pathData="M59,38 A2,2 0 1,1 63,38 A2,2 0 1,1 59,38 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Nose — darker red -->
+    <path
+        android:pathData="M37,56 A11,10 0 1,1 59,56 A11,10 0 1,1 37,56 Z"
+        android:fillColor="#C62828" />
+
+    <!-- Nose highlight -->
+    <path
+        android:pathData="M40,52 A4,3 0 1,1 48,52 A4,3 0 1,1 40,52 Z"
+        android:fillColor="#EF9A9A" />
+
+    <!-- Warning X mark on forehead -->
+    <path
+        android:pathData="M20,18 L30,28"
+        android:fillColor="#00000000"
+        android:strokeColor="#B71C1C"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M30,18 L20,28"
+        android:fillColor="#00000000"
+        android:strokeColor="#B71C1C"
+        android:strokeWidth="3"
+        android:strokeLineCap="round" />
+
+</vector>

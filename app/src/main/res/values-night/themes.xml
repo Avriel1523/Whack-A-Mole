@@ -1,0 +1,13 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Night theme: reuse the same nature theme (game has its own bg drawables) -->
+    <style name="Base.Theme.WhackAMole" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/grass_green</item>
+        <item name="colorPrimaryVariant">@color/grass_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/wood_light</item>
+        <item name="colorOnSecondary">@color/text_outline</item>
+        <item name="android:windowBackground">@color/sky_blue_dark</item>
+        <item name="materialButtonStyle">@style/Widget.App.Button.Wood</item>
+    </style>
+</resources>
+

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="60dp"
+    android:viewportWidth="120"
+    android:viewportHeight="60">
+
+    <!-- Cloud body -->
+    <path
+        android:pathData="M20,45 Q10,45 10,35 Q10,25 20,25 Q20,15 32,15 Q38,8 50,10 Q60,5 70,12 Q82,10 86,20 Q96,20 98,30 Q100,40 90,42 Z"
+        android:fillColor="#FFFFFF"
+        android:strokeColor="#E0E0E0"
+        android:strokeWidth="1.5" />
+
+</vector>

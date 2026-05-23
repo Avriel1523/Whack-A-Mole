@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/bg_gameover_card"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/select_difficulty"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@color/text_outline"
+        android:shadowColor="#80000000"
+        android:shadowDx="2" android:shadowDy="2" android:shadowRadius="3"
+        android:layout_marginBottom="20dp" />
+
+    <!-- Easy — always unlocked -->
+    <Button
+        android:id="@+id/diffEasy"
+        android:layout_width="220dp" android:layout_height="54dp"
+        android:layout_marginBottom="12dp"
+        android:text="@string/btn_easy"
+        android:textSize="18sp" android:textStyle="bold"
+        android:textColor="@color/text_outline"
+        android:background="@drawable/btn_wood_plank"
+        android:stateListAnimator="@null" />
+
+    <!-- Normal — locked until 250 pts on Easy -->
+    <Button
+        android:id="@+id/diffNormal"
+        android:layout_width="220dp" android:layout_height="54dp"
+        android:layout_marginBottom="4dp"
+        android:text="@string/btn_normal_locked"
+        android:textSize="18sp" android:textStyle="bold"
+        android:textColor="#BDBDBD"
+        android:background="@drawable/btn_wood_plank_locked"
+        android:stateListAnimator="@null" />
+
+    <TextView
+        android:id="@+id/normalHintDialog"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/btn_normal_hint"
+        android:textSize="11sp"
+        android:textStyle="italic"
+        android:textColor="#FFE082"
+        android:shadowColor="@color/text_outline"
+        android:shadowDx="1" android:shadowDy="1" android:shadowRadius="1"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Hard — locked until 500 pts on Normal -->
+    <Button
+        android:id="@+id/diffHard"
+        android:layout_width="220dp" android:layout_height="54dp"
+        android:layout_marginBottom="4dp"
+        android:text="@string/btn_hard_locked"
+        android:textSize="18sp" android:textStyle="bold"
+        android:textColor="#BDBDBD"
+        android:background="@drawable/btn_wood_plank_locked"
+        android:stateListAnimator="@null" />
+
+    <TextView
+        android:id="@+id/hardHintDialog"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/btn_hard_hint"
+        android:textSize="11sp"
+        android:textStyle="italic"
+        android:textColor="#FFE082"
+        android:shadowColor="@color/text_outline"
+        android:shadowDx="1" android:shadowDy="1" android:shadowRadius="1"
+        android:layout_marginBottom="12dp" />
+
+    <!-- Extreme — locked until 550 pts on Hard -->
+    <Button
+        android:id="@+id/diffExtreme"
+        android:layout_width="220dp" android:layout_height="54dp"
+        android:layout_marginBottom="4dp"
+        android:text="@string/btn_extreme_locked"
+        android:textSize="18sp" android:textStyle="bold"
+        android:textColor="#BDBDBD"
+        android:background="@drawable/btn_wood_plank_locked"
+        android:stateListAnimator="@null" />
+
+    <TextView
+        android:id="@+id/extremeHintDialog"
+        android:layout_width="220dp"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:text="@string/btn_extreme_hint"
+        android:textSize="11sp"
+        android:textStyle="italic"
+        android:textColor="#FFE082"
+        android:shadowColor="@color/text_outline"
+        android:shadowDx="1" android:shadowDy="1" android:shadowRadius="1"
+        android:layout_marginBottom="4dp" />
+
+</LinearLayout>

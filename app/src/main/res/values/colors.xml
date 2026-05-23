@@ -1,0 +1,20 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Nature palette -->
+    <color name="sky_blue">#87CEEB</color>
+    <color name="sky_blue_dark">#5BA3C9</color>
+    <color name="grass_green">#4CAF50</color>
+    <color name="grass_dark">#388E3C</color>
+    <color name="dirt_brown">#795548</color>
+    <color name="dirt_dark">#4E342E</color>
+    <color name="dirt_light">#A1887F</color>
+    <color name="wood_light">#D4A96A</color>
+    <color name="wood_dark">#8B5E3C</color>
+    <color name="wood_grain">#C49A5A</color>
+    <color name="text_outline">#3E2000</color>
+    <color name="diglett_tan">#E8C49A</color>
+    <color name="diglett_nose">#E57373</color>
+    <color name="diglett_cream">#FFF8E1</color>
+</resources>

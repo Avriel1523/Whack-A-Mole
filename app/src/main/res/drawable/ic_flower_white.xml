@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Top-down small white clover-style flower -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="30dp"
+    android:height="30dp"
+    android:viewportWidth="30"
+    android:viewportHeight="30">
+
+    <!-- Petal top -->
+    <path
+        android:pathData="M15,15 Q13,8 15,3 Q17,8 15,15 Z"
+        android:fillColor="#FAFAFA" />
+    <!-- Petal right -->
+    <path
+        android:pathData="M15,15 Q22,13 27,15 Q22,17 15,15 Z"
+        android:fillColor="#F5F5F5" />
+    <!-- Petal bottom -->
+    <path
+        android:pathData="M15,15 Q13,22 15,27 Q17,22 15,15 Z"
+        android:fillColor="#FAFAFA" />
+    <!-- Petal left -->
+    <path
+        android:pathData="M15,15 Q8,13 3,15 Q8,17 15,15 Z"
+        android:fillColor="#F5F5F5" />
+
+    <!-- Centre -->
+    <path
+        android:pathData="M11,15 A4,4 0 1,1 19,15 A4,4 0 1,1 11,15 Z"
+        android:fillColor="#FFD54F" />
+
+</vector>
